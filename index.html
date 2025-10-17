@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character encoding for proper text display -->
+    <meta charset="UTF-8">
+    
+    <!-- Viewport meta tag for responsive design -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Page title displayed in browser tab -->
+    <title>Wireframe Page</title>
+    
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Main header section -->
+    <header class="header">
+        <div class="container">
+            <!-- Site logo/brand -->
+            <h1 class="logo">Brand Logo</h1>
+            
+            <!-- Main navigation menu -->
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero section for main content -->
+    <section class="hero">
+        <div class="container">
+            <h2 class="hero-title">Welcome to Our Wireframe</h2>
+            <p class="hero-text">This is a clean, well-structured wireframe page with semantic HTML, organized CSS, and safe JavaScript.</p>
+            <button class="btn btn-primary" id="heroBtn">Get Started</button>
+        </div>
+    </section>
+
+    <!-- Main content area -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Feature cards section -->
+            <section class="features">
+                <h2 class="section-title">Features</h2>
+                
+                <!-- Feature card 1 -->
+                <div class="feature-card">
+                    <h3 class="card-title">Well Commented</h3>
+                    <p class="card-text">All code includes clear, descriptive comments explaining functionality.</p>
+                </div>
+                
+                <!-- Feature card 2 -->
+                <div class="feature-card">
+                    <h3 class="card-title">Clean Code</h3>
+                    <p class="card-text">Organized, readable code following best practices and conventions.</p>
+                </div>
+                
+                <!-- Feature card 3 -->
+                <div class="feature-card">
+                    <h3 class="card-title">Safe JavaScript</h3>
+                    <p class="card-text">Secure JavaScript with proper input validation and error handling.</p>
+                </div>
+            </section>
+
+            <!-- Contact form section -->
+            <section class="contact-section">
+                <h2 class="section-title">Contact Us</h2>
+                <form class="contact-form" id="contactForm">
+                    <!-- Name input field -->
+                    <div class="form-group">
+                        <label for="name" class="form-label">Name:</label>
+                        <input 
+                            type="text" 
+                            id="name" 
+                            name="name" 
+                            class="form-input" 
+                            required
+                            aria-label="Your name"
+                        >
+                    </div>
+                    
+                    <!-- Email input field -->
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email:</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            class="form-input" 
+                            required
+                            aria-label="Your email address"
+                        >
+                    </div>
+                    
+                    <!-- Message textarea -->
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message:</label>
+                        <textarea 
+                            id="message" 
+                            name="message" 
+                            class="form-textarea" 
+                            rows="4" 
+                            required
+                            aria-label="Your message"
+                        ></textarea>
+                    </div>
+                    
+                    <!-- Submit button -->
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+                
+                <!-- Form feedback message area -->
+                <div id="formFeedback" class="form-feedback" role="alert" aria-live="polite"></div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer section -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">&copy; 2025 Wireframe Page. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Link to external JavaScript file - placed at end for better page load performance -->
+    <script src="script.js"></script>
+</body>
+</html>
